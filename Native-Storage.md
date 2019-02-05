@@ -1,0 +1,1 @@
+En la base de datos local solo guardo la variable 'sesion' que controla si la sesión está iniciada en ese dispositivo para evitar presentar el login siempre que se abra la aplicación. Esta variable solo toma los valores 'si' o 'no'.
