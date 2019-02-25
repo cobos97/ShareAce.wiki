@@ -1,0 +1,1 @@
+[Enlace al plan de pruebas](https://github.com/cobos97/ShareAce/blob/master/Pruebas%20ShareAceFinal.pdf)
