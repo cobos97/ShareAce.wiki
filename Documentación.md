@@ -1,0 +1,1 @@
+[Api generada con CompoDoc](https://cobos97.github.io/ShareAce/)
