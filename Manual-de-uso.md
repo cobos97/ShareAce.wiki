@@ -1,0 +1,1 @@
+[Enlace al manual](https://github.com/cobos97/ShareAce/blob/master/Manual-de-usuario-shareace.pdf)
